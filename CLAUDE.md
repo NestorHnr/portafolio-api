@@ -121,3 +121,8 @@ Lo que pertenezca a otra fase se anota en el resumen como propuesta, no se imple
 - La acción es destructiva o irreversible.
 - Un test o el CI siguen fallando después de 2 intentos razonables.
 - Necesitas una credencial real o un dato que solo Néstor tiene.
+## Contexto en el vault
+- Nota del proyecto: C:\Users\nesto\Claude\Vault-Nestor\01-Proyectos\portafolio-api.md
+- Si la sesión tiene acceso al vault, lee esa nota antes de empezar.
+- Al terminar, actualiza en esa nota: Estado actual, Decisiones y Pendientes.
+- No escribas en ninguna otra carpeta del vault.
